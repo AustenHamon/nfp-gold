@@ -7,9 +7,9 @@
   "down_word": "Miss",
   "call_rule": "The call is sell on a beat and buy on a miss",
   "lean_note": "Since 2015, NFP beat the forecast in 58% of releases and missed it in 41%. The lean lands slightly on sell.",
-  "updated": "2026-11-10",
-  "next_release": null,
-  "next_forecast": null,
+  "updated": "2026-12-03",
+  "next_release": "2026-12-04",
+  "next_forecast": 92.0,
   "releases": 138,
   "p_beat": 0.5797,
   "p_buy": 0.4493,
@@ -1350,6 +1350,14 @@
     "losses": 0,
     "streak": 1,
     "rows": [
+      {
+        "date": "2026-12-04",
+        "call": "SELL",
+        "p_beat": 0.5797,
+        "forecast": 92.0,
+        "move_1m": null,
+        "won": null
+      },
       {
         "date": "2026-11-06",
         "call": "SELL",
