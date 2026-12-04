@@ -6,24 +6,24 @@
   "up_word": "Beat",
   "down_word": "Miss",
   "call_rule": "The call is sell on a beat and buy on a miss",
-  "lean_note": "Since 2015, NFP beat the forecast in 58% of releases and missed it in 41%. The lean lands slightly on sell.",
-  "updated": "2026-12-03",
-  "next_release": "2026-12-04",
-  "next_forecast": 92.0,
-  "releases": 138,
-  "p_beat": 0.5797,
-  "p_buy": 0.4493,
+  "lean_note": "Since 2015, NFP beat the forecast in 58% of releases and missed it in 42%. The lean lands slightly on sell.",
+  "updated": "2026-12-04",
+  "next_release": null,
+  "next_forecast": null,
+  "releases": 139,
+  "p_beat": 0.5755,
+  "p_buy": 0.4532,
   "buckets": [
     {
       "label": "Big miss",
       "desc": "Missed by 75K or more",
       "lo": null,
       "hi": -75,
-      "n": 19,
-      "p_buy_1m": 0.8421,
-      "p_buy_5m": 0.7895,
-      "avg_1m": 0.3777,
-      "avg_5m": 0.3975
+      "n": 20,
+      "p_buy_1m": 0.85,
+      "p_buy_5m": 0.8,
+      "avg_1m": 0.4296,
+      "avg_5m": 0.4687
     },
     {
       "label": "Small miss",
@@ -86,22 +86,31 @@
       "when": "With a surprise over 40K",
       "lo": 40,
       "hi": null,
-      "n": 85,
-      "win": 0.8471,
-      "avg_move": 0.4108
+      "n": 86,
+      "win": 0.8488,
+      "avg_move": 0.4225
     }
   ],
   "track": {
-    "n": 137,
-    "wins_1m": 107,
-    "win_1m": 0.781,
-    "win_5m": 0.7372,
+    "n": 138,
+    "wins_1m": 108,
+    "win_1m": 0.7826,
+    "win_5m": 0.7391,
     "lean_side": "SELL",
-    "lean_win": 0.5507,
+    "lean_win": 0.5468,
     "lean_desc": null,
     "since": "2015-01-09"
   },
   "history": [
+    {
+      "date": "2026-12-04",
+      "actual": -6.0,
+      "forecast": 92.0,
+      "surprise": -98.0,
+      "move_1m": 1.417,
+      "call": "BUY",
+      "won": true
+    },
     {
       "date": "2026-11-06",
       "actual": 165.0,
@@ -1347,16 +1356,16 @@
   ],
   "live": {
     "wins": 1,
-    "losses": 0,
-    "streak": 1,
+    "losses": 1,
+    "streak": 0,
     "rows": [
       {
         "date": "2026-12-04",
         "call": "SELL",
         "p_beat": 0.5797,
         "forecast": 92.0,
-        "move_1m": null,
-        "won": null
+        "move_1m": 1.417,
+        "won": false
       },
       {
         "date": "2026-11-06",
