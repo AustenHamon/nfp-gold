@@ -6,13 +6,13 @@
   "up_word": "Hotter",
   "down_word": "Cooler",
   "call_rule": "The call is sell when core CPI comes in hotter than forecast and buy when it comes in cooler",
-  "lean_note": "Last month Core CPI came in hotter. Since 2015, after a month like that the next one came in hotter 46%, in line 32% and cooler 22%. If it surprises, it's 68% likely to be hotter, so the lean lands on sell.",
-  "updated": "2026-12-10",
-  "next_release": "2026-12-10",
-  "next_forecast": 0.2,
-  "releases": 138,
-  "p_beat": 0.4634,
-  "p_buy": 0.4599,
+  "lean_note": "Last month Core CPI came in in line. Since 2015, after a month like that the next one came in hotter 22%, in line 37% and cooler 41%. If it surprises, it's 65% likely to be cooler, so the lean lands on buy.",
+  "updated": "2026-12-11",
+  "next_release": null,
+  "next_forecast": null,
+  "releases": 139,
+  "p_beat": 0.2245,
+  "p_buy": 0.609,
   "buckets": [
     {
       "label": "Much cooler",
@@ -41,11 +41,11 @@
       "desc": "Matched the forecast",
       "lo": -0.05,
       "hi": 0.05,
-      "n": 49,
-      "p_buy_1m": 0.5306,
-      "p_buy_5m": 0.5714,
-      "avg_1m": 0.0185,
-      "avg_5m": 0.0655
+      "n": 50,
+      "p_buy_1m": 0.52,
+      "p_buy_5m": 0.56,
+      "avg_1m": 0.0158,
+      "avg_5m": 0.0544
     },
     {
       "label": "Hotter",
@@ -77,9 +77,9 @@
       "when": "When core CPI matches the forecast",
       "lo": 0,
       "hi": 0.05,
-      "n": 49,
-      "win": 0.5306,
-      "avg_move": 0.1719
+      "n": 50,
+      "win": 0.52,
+      "avg_move": 0.1707
     },
     {
       "key": "strong",
@@ -97,12 +97,21 @@
     "wins_1m": 77,
     "win_1m": 0.8652,
     "win_5m": 0.7865,
-    "lean_side": "SELL",
-    "lean_win": 0.5487,
-    "lean_desc": "right using last month's surprise, tested on 113 releases with only the data known before each one",
+    "lean_side": "BUY",
+    "lean_win": 0.5526,
+    "lean_desc": "right using last month's surprise, tested on 114 releases with only the data known before each one",
     "since": "2015-01-16"
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "actual": 0.2,
+      "forecast": 0.2,
+      "surprise": 0.0,
+      "move_1m": -0.115,
+      "call": null,
+      "won": null
+    },
     {
       "date": "2026-11-10",
       "actual": 0.3,
@@ -1347,10 +1356,18 @@
     }
   ],
   "live": {
-    "wins": 0,
+    "wins": 1,
     "losses": 1,
-    "streak": 0,
+    "streak": 1,
     "rows": [
+      {
+        "date": "2026-12-10",
+        "call": "SELL",
+        "p_beat": 0.46,
+        "forecast": 0.2,
+        "move_1m": -0.115,
+        "won": true
+      },
       {
         "date": "2026-11-10",
         "call": "BUY",
